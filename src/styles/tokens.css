@@ -1,0 +1,68 @@
+/* Design tokens — "Telugu heritage".
+   Variable names are roles kept from v1 so every page picks them up:
+   --navy = primary deep colour (maroon), --gold = antique gold, --ivory = sandal paper,
+   --kumkum = the tilak dot (small marks only). */
+:root {
+  --navy: #5c1420;          /* maroon */
+  --navy-deep: #3d0b14;
+  --ivory: #f7efe1;         /* sandal */
+  --gold: #c39a45;          /* antique gold: rules, ornaments, buttons */
+  --gold-ink: #8d6a22;      /* gold dark enough for text on light */
+  --gold-wash: #efe1bf;
+  --gold-soft: #e6cf96;     /* gold for text on maroon */
+  --white: #fffcf6;
+  --grey: #f2e9d8;
+  --line: #e4d6bb;
+  --kumkum: #c1121f;
+  --ink: #2b1a14;           /* warm near-black brown for text */
+  --muted: #6b5a4c;
+  --paper: #fffcf6;
+
+  --f-sans: 'Anek Telugu', 'Noto Sans Telugu', system-ui, sans-serif;
+  --f-serif: 'Tiro Telugu', 'Noto Serif Telugu', Georgia, serif;
+  --f-en-display: var(--f-serif);
+  --f-en-body: var(--f-sans);
+  --f-te-display: var(--f-serif);
+  --f-te-body: var(--f-sans);
+
+  /* modest scale, ratio 1.2 from 16px */
+  --s-0: 1rem;
+  --s-1: 1.15rem;
+  --s-2: 1.35rem;
+  --s-3: 1.65rem;
+  --s-4: 2rem;
+  --s-5: 2.4rem;
+  --s-6: 2.9rem;
+
+  --gutter: 20px;
+  --max: 1200px;
+  --radius: 2px;
+  --header-h: 76px;
+  --ledger-name: 170px;
+}
+
+/* A. Maroon & Gold — default (values above). */
+:root[data-palette='saffron'] { }
+
+/* B. Navy & Gold. */
+:root[data-palette='institutional'] {
+  --navy: #14294a;
+  --navy-deep: #0c1a31;
+  --kumkum: #b3261e;
+}
+
+/* C. Field green & Turmeric. */
+:root[data-palette='field'] {
+  --navy: #1d4031;
+  --navy-deep: #112a1f;
+  --gold: #c9921f;
+  --gold-ink: #85600f;
+  --gold-soft: #ecd08a;
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 36px; --header-h: 84px; --ledger-name: 230px; }
+}
+@media (min-width: 1280px) {
+  :root { --gutter: 48px; }
+}
